@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__pr-agent__analyze_file_changes",
+      "mcp__pr-agent__get_pr_templates",
+      "mcp__pr-agent__suggest_template",
+      "Bash(ls:*)"
+    ],
+    "deny": []
+  }
+}
